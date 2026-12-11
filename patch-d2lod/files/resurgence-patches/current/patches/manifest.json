@@ -3,7 +3,7 @@
         {
             "name": "D2Resurgence.dll",
             "crc": "f0fdec3e",
-            "last_modified": "2026-12-11T17:18:14.502992Z",
+            "last_modified": "2026-12-11T18:54:32.613829Z",
             "content_length": 51200,
             "ignore_crc": false,
             "deprecated": false
@@ -11,7 +11,7 @@
         {
             "name": "Patch_D2_R1_21.mpq",
             "crc": "2b343c38",
-            "last_modified": "2026-12-11T17:18:14.575992Z",
+            "last_modified": "2026-12-11T18:54:32.721831Z",
             "content_length": 21883872,
             "ignore_crc": false,
             "deprecated": false
@@ -19,7 +19,7 @@
         {
             "name": "D2ResurgenceServer.dll",
             "crc": "feb38c90",
-            "last_modified": "2026-12-11T17:18:14.503425Z",
+            "last_modified": "2026-12-11T18:54:32.615647Z",
             "content_length": 42496,
             "ignore_crc": false,
             "deprecated": false
