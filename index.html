@@ -2,128 +2,79 @@
 <html lang="en">
 
 <head>
-
-  <!-- Basic Page Needs
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <meta charset="utf-8">
-  <title>Diablo 2 Resurgence</title>
-  <meta name="description" content="Home for the Resurgence mod">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diablo II Resurgence</title>
+  <meta name="description" content="Resurgence is a Diablo II: Lord of Destruction mod focused on loot, character builds, quality of life and endgame content.">
   <meta name="author" content="resurgencedevs">
 
-  <!-- Mobile Specific Metas
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Diablo II Resurgence">
+  <meta property="og:description" content="A Diablo II: Lord of Destruction mod focused on loot, character builds, quality of life and endgame content.">
+  <meta property="og:url" content="https://d2resurgence.github.io/">
+  <meta property="og:image" content="https://d2resurgence.github.io/images/title_resurgence.png">
 
-  <!-- CSS
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <link rel="stylesheet" href="css/skeleton.css">
-
-  <!-- Favicon
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <link rel="icon" type="image/png" href="images/favicon.png">
-
 </head>
 
 <body>
-  <!-- Primary Page Layout  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <div class="container">
-    <div class="row">
-      <div class="u-full-width" id="topbar">
-      </div>
-    </div>
-    <div class="row">
-      <div class="u-full-width" id="banner">
-      </div>
-    </div>
-    <div id="content">
-      <div id="fancy_intro">
+  <div id="topbar"></div>
+
+  <main id="content">
+    <h1 id="resurgence_title">
+      <img src="images/title_resurgence.png" width="600" height="92" alt="Resurgence">
+    </h1>
+
+    <p id="fancy_intro">
+      Greetings, stranger. I'm not surprised to see your kind here. Many adventurers have traveled this way since
+      the recent troubles began. No doubt you've heard about the tragedy that befell the town of Tristram. Some say
+      that Diablo, the Lord of Terror, walks the world again...
+    </p>
+
+    <div id="intro_text">
       <p>
-        Greetings, stranger. I'm not surprised to see your kind here. Many adventurers have traveled this way since
-        the recent troubles began.
-        No doubt you've heard about the tragedy that befell the town of Tristram. Some say that Diablo, the Lord of
-        Terror, walks the world again...
+        Resurgence aims to meaningfully expand upon Diablo II's core game while preserving the original experience
+        and atmosphere. These modifications are primarily focused on loot, character build customization,
+        quality-of-life and endgame content.
       </p>
-      </div>
-      <div class="intro_row">
-        <div id="intro_text">
-
-          <div id="resurgence_title">
-            <img src="images/title_resurgence.png">
-          </div>
-          <p>
-            Resurgence aims to meaningfully expand upon Diablo II's core game while
-            preserving the original experience and atmosphere.
-
-            These modifications are primarily focused on loot, character build customization, quality-of-life and
-            endgame content.
-          </p>
-          <p>
-            Both single player and multiplayer are supported in the Legacy (Diablo II: Lord of Destruction) version
-            and our online servers have regular ladder seasons. The Resurrected version of Resurgence is single player
-            only.
-          </p>
-        </div>
-        
-        <div class = "panel_holder">
-          <div class="intro_panel">
-            <div class="download_column">
-              <p>
-                Install, play online and keep up to date with our launcher. Manual installation files are available on
-                this repository.
-              </p>
-              <div class="download_buttons">
-                <div id="windows_installer_logo">
-                  <img src="images/windows_installer.png" width="50" />
-                </div>
-                <div class="grey_button">Download</div>
-              </div>
-            </div>
-            <div class="d2_logo_column">
-              <img src="images/logo_d2lod.png" width="150" />
-            </div>
-          </div>
-          <div id="naughty_spacer"></div>
-          <div class="intro_panel">
-            <div class="download_column">
-              <p> This version is currently in beta, visit our page on the Nexus Mods
-                website for patch download and installation. </p>
-            
-            <div class="download_buttons">
-            <div class="grey_button">
-              <img src="images/logo_nexus_mods.png" id="nexus_logo" width="150" />
-            </div>
-          </div>
-        </div>
-            <div class="d2_logo_column">
-              <img src="images/logo_d2resurrected.png" width="150" />
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="row separator"></div>
-      <div id="skills_row">
-        <div id="skills_text">
-          <p>
-            Discord.
-            Armoury.
-            Patch Github.
-            Launcher Github.
-            Launcher FAQ.
-          </p>
-        </div>
-        <div id="skills_panel"></div>
-        <p>Meow.</p>
-      </div>
-
-      <div class="row separator"></div>
-      </div>
-    
+      <p>
+        Both single player and multiplayer are supported, and our online servers have regular ladder seasons.
+      </p>
     </div>
-  </div>
-  <div id="footer">
-  </div>
-  <!-- End Document
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+
+    <div id="panels">
+      <div class="intro_panel">
+        <div class="download_column">
+          <p>
+            Install, play online and keep up to date with our launcher. Manual installation files are available
+            on&nbsp;<a href="https://github.com/d2resurgence/d2resurgence.github.io#manual-installation">GitHub</a>.
+          </p>
+          <div class="download_buttons">
+            <img id="windows_installer_logo" src="images/windows_installer.png" width="50" height="44" alt="">
+            <a class="grey_button" href="https://github.com/DoctorWoot420/resurgence-launcher/releases/latest">Download</a>
+          </div>
+        </div>
+        <div class="d2_logo_column">
+          <img src="images/logo_d2lod.png" width="150" height="84" alt="Diablo II: Lord of Destruction">
+        </div>
+      </div>
+
+      <div class="intro_panel">
+        <div class="download_column">
+          <h2>Resurgence 2</h2>
+          <span class="grey_button disabled">Coming soon...</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="community">
+      <a class="grey_button" href="https://discord.gg/0cDYwWrMLIImycvz">Discord</a>
+      <a class="grey_button" href="https://d2resurgencearmory.com/">Armoury</a>
+    </div>
+  </main>
+
+  <div id="footer"></div>
 </body>
 
 </html>

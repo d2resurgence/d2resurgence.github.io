@@ -250,7 +250,7 @@ hr {
 
 @font-face {
   font-family: "Exocet Light";
-  src: url("../files/EXL_____.eot?") format("eot"), url("../files/EXL_____.woff") format("woff"), url("../files/EXL_____.ttf") format("truetype"), url("../files/EXL_____.svg#ExocetLight") format("svg");
+  src: url("../files/EXL_____.woff") format("woff");
   font-weight: normal;
   font-style: normal;
 }
@@ -262,7 +262,7 @@ hr {
   font-style: normal;
 }
 
-#font-face {
+@font-face {
   font-family: "Cardo Regular";
   src: url("../files/Cardo-Regular.ttf");
   font-weight: normal;
@@ -280,175 +280,160 @@ th {
   font-weight: 800;
 }
 
-div#topbar {
-  position: fixed;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100vw;
-  max-width: 2560px;
-  height: 70px;
-  background-image: url("../images/topbar.png");
-  background-repeat: no-repeat;
-  background-position: center top;
-  background-size: 100%;
-  z-index: 15 !important;
+/* The footer stays at the bottom of the window when the page is shorter than it. */
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-div#banner {
-  display: block;
-  position: relative;
-  width: 100vw;
-  max-width: 1024px;
-  height: 364px;
-  background-image: url("../images/banner.png");
-  background-repeat: no-repeat;
-  background-position: center bottom;
-  /* Center the background image */
-  z-index: 1 !important;
+div#topbar,
+div#footer {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 2560px;
+  aspect-ratio: 2963 / 70;
   margin: 0 auto;
-  /* Center the banner horizontally */
-}
-
-@media (max-width: 1000px) {
-  div#banner {
-    display: none;
-    /* Hide the banner on smaller screens */
-  }
-}
-
-#footer {
-  display: block;
-  width: 100vw;
-  max-width: 2560px;
-  height: 70px;
-  background-image: url("../images/bottombar.png");
   background-repeat: no-repeat;
-  background-position: center top;
-  background-size: 100%;
-  z-index: 15 !important;
+  background-size: 100% 100%;
 }
 
-#footer {
-  -webkit-transform: scaleY(-1);
-  -moz-transform: scaleY(-1);
-  -ms-transform: scaleY(-1);
-  -o-transform: scaleY(-1);
+div#topbar {
+  background-image: url("../images/topbar.png");
+}
+
+div#footer {
+  background-image: url("../images/bottombar.png");
   transform: scaleY(-1);
 }
 
 #content {
-  padding: 16px;
-  margin-top: 25px;
+  flex: 1 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1212px;
+  margin: 0 auto;
+  padding: 0 16px 28px;
 }
 
-#skills_row {
-  display: flex;
+#content a:not(.grey_button) {
+  color: #baa76a;
 }
 
-#temporary_row {
-  display: flex;
+#content a:not(.grey_button):hover {
+  color: #f0dc96;
 }
 
-#skills_panel {
-  display: flex;
-  width: 580px;
-}
-
-.intro_row {
-  display: flex;
-}
-
-.intro_row #intro_text {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  font-size: 20px;
-  text-align: center;
-}
-
-.intro_row #intro_text p {
-margin-right: 45px;
-}
-
-#content #fancy_intro {
-  font-family: "Cardo Italic";
-  font-size: 24px;
-  margin-top: 0px;
-  margin-bottom: 50px;
+#content p {
+  text-wrap: balance;
 }
 
 #resurgence_title {
+  margin: 24px 0 28px;
+  line-height: 0;
+  text-align: center;
+}
+
+#resurgence_title img {
+  max-width: 100%;
+  height: auto;
+}
+
+#fancy_intro,
+#intro_text {
+  max-width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+#fancy_intro {
+  font-family: "Cardo Italic";
+  font-size: 22px;
+  margin-bottom: 28px;
+}
+
+#intro_text {
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+
+#panels {
   display: flex;
-  justify-content: space-around;
-  margin-bottom: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
 }
 
-#naughty_spacer {
-  height: 25px;
-}
-
-.panel_holder {
-}
-
+/* The frame's top strip and corner ornaments are sliced out of the art, so they keep their size at any width. */
 .intro_panel {
   display: flex;
-  justify-content: space-between;
-  align-items: stretch;
-  width: 580px;
-  height: 211px;
-  background-image: url("../images/panel_grey_1.png");
-  background-size: contain;
-  background-repeat: no-repeat;
+  align-items: center;
+  box-sizing: border-box;
+  flex: 1 1 480px;
+  min-width: 0;
+  max-width: 580px;
+  min-height: 211px;
+  padding: 8px 0;
+  border: 44px solid #333;
+  border-width: 44px 33px 34px;
+  border-image: url("../images/panel_grey_1.png") 95 70 72 fill / 44px 33px 34px stretch;
 }
 
-.intro_panel>div {
-  margin-top: 43px;
-  margin-bottom: 16px;
+.intro_panel h2 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: normal;
+  color: #baa76a;
+  text-shadow: 1px 1px 1px #111;
 }
 
 .intro_panel .download_column {
-  flex-basis: 64%;
-  margin-left: 30px;
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
+  align-items: center;
+  gap: 14px;
 }
 
 .intro_panel .download_column p {
-  text-align: center;
   margin: 0;
-  margin-top: 10px;
+  text-align: center;
 }
 
 .intro_panel .download_buttons {
   display: flex;
-  justify-content: right;
   align-items: center;
-}
-
-.intro_panel #windows_installer_logo {
-  margin-right: 20px;
-  margin-top: 10px;
+  gap: 16px;
+  max-width: 100%;
 }
 
 .intro_panel .d2_logo_column {
-  flex-grow: 1;
+  flex: 0 0 auto;
+  margin-left: 12px;
+  line-height: 0;
+}
+
+#community {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
   justify-content: center;
-  margin-right: 20px;
+  gap: 16px;
+  margin-top: 24px;
 }
 
 .grey_button {
   display: flex;
+  flex: 0 1 auto;
   align-items: center;
   justify-content: center;
-  margin-right: 35px;
   width: 237px;
+  max-width: 100%;
   height: 61px;
   background-image: url("../images/button_grey_1.png");
-  background-size: contain;
+  background-size: 100% 100%;
   background-repeat: no-repeat;
   font-family: "Exocet Light";
   font-size: 22px;
@@ -457,10 +442,35 @@ margin-right: 45px;
   text-shadow: 1px 1px 1px #111;
 }
 
-.fancy_divider {
-  display: flex;
-  justify-content: space-around;
-  margin-bottom: 25px;
+a.grey_button:hover,
+a.grey_button:focus-visible {
+  color: #f0dc96;
+}
+
+.grey_button.disabled {
+  font-size: 18px;
+  color: #8a7c52;
+  cursor: default;
+}
+
+@media (max-width: 560px) {
+  #fancy_intro {
+    font-size: 19px;
+  }
+
+  #intro_text {
+    font-size: 17px;
+  }
+
+  .intro_panel .d2_logo_column,
+  .intro_panel #windows_installer_logo {
+    display: none;
+  }
+
+  .intro_panel h2 {
+    font-size: 21px;
+    white-space: nowrap;
+  }
 }
 
 /* The sticky class is added to the navbar with JS when it reaches its scroll position */
