@@ -1,3 +1,12 @@
 {
-    "files": []
+    "files": [
+        {
+            "name": "Patch_D2_R1_21_a.mpq",
+            "crc": "3bf4f2c4",
+            "last_modified": "2026-12-13T13:37:38.540518Z",
+            "content_length": 21884128,
+            "ignore_crc": false,
+            "deprecated": false
+        }
+    ]
 }
