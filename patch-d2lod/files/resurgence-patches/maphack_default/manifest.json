@@ -1,42 +1,42 @@
 {
     "files": [
         {
-            "name": "BH_settings.cfg",
-            "crc": "",
-            "last_modified": "2026-12-14T18:27:47.235896Z",
-            "content_length": 11984,
-            "ignore_crc": true,
-            "deprecated": false
-        },
-        {
             "name": "BH.dll",
-            "crc": "c89e3a48",
-            "last_modified": "2026-12-14T18:27:47.235896Z",
-            "content_length": 1669120,
+            "crc": "da9cd350",
+            "last_modified": "2026-12-14T20:58:17.205832Z",
+            "content_length": 1688064,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "BH.cfg",
             "crc": "",
-            "last_modified": "2026-12-14T18:27:47.234896Z",
+            "last_modified": "2026-12-14T20:58:17.199832Z",
             "content_length": 681905,
+            "ignore_crc": true,
+            "deprecated": false
+        },
+        {
+            "name": "buffs.mpq",
+            "crc": "b61f5dda",
+            "last_modified": "2026-12-14T20:58:17.206832Z",
+            "content_length": 96632,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "BH_settings.cfg",
+            "crc": "",
+            "last_modified": "2026-12-14T20:58:17.206832Z",
+            "content_length": 11984,
             "ignore_crc": true,
             "deprecated": false
         },
         {
             "name": "BH_build_lines.txt",
             "crc": "ebdda494",
-            "last_modified": "2026-12-14T18:27:47.235896Z",
+            "last_modified": "2026-12-14T20:58:17.206832Z",
             "content_length": 36473,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "buffs.mpq",
-            "crc": "b61f5dda",
-            "last_modified": "2026-12-14T18:27:47.235896Z",
-            "content_length": 96632,
             "ignore_crc": false,
             "deprecated": false
         }
