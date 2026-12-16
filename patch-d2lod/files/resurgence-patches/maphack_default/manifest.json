@@ -3,23 +3,23 @@
         {
             "name": "BH_settings.cfg",
             "crc": "",
-            "last_modified": "2026-12-16T16:40:35.123436Z",
+            "last_modified": "2026-12-16T16:57:40.697853Z",
             "content_length": 11984,
             "ignore_crc": true,
             "deprecated": false
         },
         {
             "name": "BH.dll",
-            "crc": "da9cd350",
-            "last_modified": "2026-12-16T16:40:35.123436Z",
-            "content_length": 1688064,
+            "crc": "b4796bb6",
+            "last_modified": "2026-12-16T16:57:40.696853Z",
+            "content_length": 1697280,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "BH.cfg",
             "crc": "",
-            "last_modified": "2026-12-16T16:40:35.121909Z",
+            "last_modified": "2026-12-16T16:57:40.688853Z",
             "content_length": 681905,
             "ignore_crc": true,
             "deprecated": false
@@ -27,7 +27,7 @@
         {
             "name": "BH_build_lines.txt",
             "crc": "ebdda494",
-            "last_modified": "2026-12-16T16:40:35.123436Z",
+            "last_modified": "2026-12-16T16:57:40.697853Z",
             "content_length": 36473,
             "ignore_crc": false,
             "deprecated": false
@@ -35,7 +35,7 @@
         {
             "name": "buffs.mpq",
             "crc": "b61f5dda",
-            "last_modified": "2026-12-16T16:40:35.123436Z",
+            "last_modified": "2026-12-16T16:57:40.697853Z",
             "content_length": 96632,
             "ignore_crc": false,
             "deprecated": false
