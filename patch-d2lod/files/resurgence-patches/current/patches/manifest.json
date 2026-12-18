@@ -1,3 +1,20 @@
 {
-    "files": []
+    "files": [
+        {
+            "name": "D2ResurgenceServer.dll",
+            "crc": "6eac3ef0",
+            "last_modified": "2026-12-18T17:43:02.075188Z",
+            "content_length": 43008,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "D2Resurgence.dll",
+            "crc": "ec8fff25",
+            "last_modified": "2026-12-18T17:43:02.074507Z",
+            "content_length": 51200,
+            "ignore_crc": false,
+            "deprecated": false
+        }
+    ]
 }
