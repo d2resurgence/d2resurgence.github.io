@@ -3,7 +3,7 @@
         {
             "name": "ddraw.dll",
             "crc": "2dc70e06",
-            "last_modified": "2026-12-20T22:44:05.682778Z",
+            "last_modified": "2026-12-20T22:58:07.648708Z",
             "content_length": 2771968,
             "ignore_crc": false,
             "deprecated": false
@@ -11,23 +11,23 @@
         {
             "name": "StormLib.dll",
             "crc": "3baa95a0",
-            "last_modified": "2026-12-20T22:44:05.575778Z",
+            "last_modified": "2026-12-20T22:58:07.541708Z",
             "content_length": 1251840,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "Patch_D2.mpq",
-            "crc": "8ef6b891",
-            "last_modified": "2026-12-20T22:44:05.568778Z",
-            "content_length": 21883796,
+            "crc": "372042dd",
+            "last_modified": "2026-12-20T22:58:07.534708Z",
+            "content_length": 21883837,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "d2fps.dll",
             "crc": "6c898e53",
-            "last_modified": "2026-12-20T22:44:05.577778Z",
+            "last_modified": "2026-12-20T22:58:07.543708Z",
             "content_length": 316416,
             "ignore_crc": false,
             "deprecated": false
@@ -35,7 +35,7 @@
         {
             "name": "D2Win.dll",
             "crc": "ed9a4f00",
-            "last_modified": "2026-12-20T22:44:05.460778Z",
+            "last_modified": "2026-12-20T22:58:07.438708Z",
             "content_length": 147456,
             "ignore_crc": false,
             "deprecated": false
@@ -43,7 +43,7 @@
         {
             "name": "README.md",
             "crc": "f9b93231",
-            "last_modified": "2026-12-20T22:44:05.570778Z",
+            "last_modified": "2026-12-20T22:58:07.536708Z",
             "content_length": 1828,
             "ignore_crc": false,
             "deprecated": false
@@ -51,7 +51,7 @@
         {
             "name": "D2Glide.dll",
             "crc": "385dc521",
-            "last_modified": "2026-12-20T22:44:05.460778Z",
+            "last_modified": "2026-12-20T22:58:07.438708Z",
             "content_length": 98304,
             "ignore_crc": false,
             "deprecated": false
@@ -59,7 +59,7 @@
         {
             "name": "Fog.dll",
             "crc": "f311bb97",
-            "last_modified": "2026-12-20T22:44:05.460778Z",
+            "last_modified": "2026-12-20T22:58:07.438708Z",
             "content_length": 212992,
             "ignore_crc": false,
             "deprecated": false
@@ -67,7 +67,7 @@
         {
             "name": "D2gfx.dll",
             "crc": "f1e0baf6",
-            "last_modified": "2026-12-20T22:44:05.460778Z",
+            "last_modified": "2026-12-20T22:58:07.438708Z",
             "content_length": 77824,
             "ignore_crc": false,
             "deprecated": false
@@ -75,7 +75,7 @@
         {
             "name": "D2Common.dll",
             "crc": "34f3b1f6",
-            "last_modified": "2026-12-20T22:44:05.453778Z",
+            "last_modified": "2026-12-20T22:58:07.431708Z",
             "content_length": 679936,
             "ignore_crc": false,
             "deprecated": false
@@ -83,7 +83,7 @@
         {
             "name": "Storm.dll",
             "crc": "5711a8b4",
-            "last_modified": "2026-12-20T22:44:05.571778Z",
+            "last_modified": "2026-12-20T22:58:07.536708Z",
             "content_length": 372736,
             "ignore_crc": false,
             "deprecated": false
@@ -91,7 +91,7 @@
         {
             "name": "d2fps.ini",
             "crc": "",
-            "last_modified": "2026-12-20T22:44:05.577778Z",
+            "last_modified": "2026-12-20T22:58:07.543708Z",
             "content_length": 1765,
             "ignore_crc": true,
             "deprecated": false
@@ -99,7 +99,7 @@
         {
             "name": "THIRD_PARTY_LICENSES.md",
             "crc": "9bc12385",
-            "last_modified": "2026-12-20T22:44:05.576778Z",
+            "last_modified": "2026-12-20T22:58:07.542708Z",
             "content_length": 113379,
             "ignore_crc": false,
             "deprecated": false
@@ -107,7 +107,7 @@
         {
             "name": "LICENSE.md",
             "crc": "74300ddc",
-            "last_modified": "2026-12-20T22:44:05.460778Z",
+            "last_modified": "2026-12-20T22:58:07.438708Z",
             "content_length": 35100,
             "ignore_crc": false,
             "deprecated": false
@@ -115,7 +115,7 @@
         {
             "name": "d2gl.ini",
             "crc": "",
-            "last_modified": "2026-12-20T22:44:05.578778Z",
+            "last_modified": "2026-12-20T22:58:07.543708Z",
             "content_length": 2831,
             "ignore_crc": true,
             "deprecated": false
@@ -123,23 +123,23 @@
         {
             "name": "glide3x.dll",
             "crc": "8f4224b6",
-            "last_modified": "2026-12-20T22:44:05.694778Z",
+            "last_modified": "2026-12-20T22:58:07.660708Z",
             "content_length": 2836992,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "D2Resurgence.dll",
-            "crc": "ec8fff25",
-            "last_modified": "2026-12-20T22:44:05.460778Z",
-            "content_length": 51200,
+            "crc": "882bf71e",
+            "last_modified": "2026-12-20T22:58:07.438708Z",
+            "content_length": 65024,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "RELEASES.md",
             "crc": "157d077b",
-            "last_modified": "2026-12-20T22:44:05.571778Z",
+            "last_modified": "2026-12-20T22:58:07.536708Z",
             "content_length": 1110,
             "ignore_crc": false,
             "deprecated": false
@@ -147,7 +147,7 @@
         {
             "name": "d2gl.mpq",
             "crc": "4bebe9ac",
-            "last_modified": "2026-12-20T22:44:05.665778Z",
+            "last_modified": "2026-12-20T22:58:07.631708Z",
             "content_length": 65115804,
             "ignore_crc": false,
             "deprecated": false
@@ -155,7 +155,7 @@
         {
             "name": "D2Game.dll",
             "crc": "abb59ee3",
-            "last_modified": "2026-12-20T22:44:05.459777Z",
+            "last_modified": "2026-12-20T22:58:07.437708Z",
             "content_length": 1138688,
             "ignore_crc": false,
             "deprecated": false

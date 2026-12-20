@@ -1,28 +1,3 @@
 {
-    "files": [
-        {
-            "name": "D2ResurgenceServer.dll",
-            "crc": "eb8c782e",
-            "last_modified": "2026-12-20T22:44:05.696584Z",
-            "content_length": 52224,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "Patch_D2_R1_21_d.mpq",
-            "crc": "372042dd",
-            "last_modified": "2026-12-20T22:44:05.706778Z",
-            "content_length": 21883837,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "D2Resurgence.dll",
-            "crc": "882bf71e",
-            "last_modified": "2026-12-20T22:44:05.695778Z",
-            "content_length": 65024,
-            "ignore_crc": false,
-            "deprecated": false
-        }
-    ]
+    "files": []
 }
