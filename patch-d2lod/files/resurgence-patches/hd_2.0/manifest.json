@@ -1,26 +1,26 @@
 {
     "files": [
         {
-            "name": "SlashDiabloHD.mpq",
-            "crc": "e7950159",
-            "last_modified": "2026-12-29T20:50:10.282765Z",
-            "content_length": 667029,
+            "name": "D2HD.dll",
+            "crc": "49bf800a",
+            "last_modified": "2026-12-29T20:58:10.270553Z",
+            "content_length": 1368064,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "Game.exe",
             "crc": "ca843b4d",
-            "last_modified": "2026-12-29T20:50:10.278270Z",
+            "last_modified": "2026-12-29T20:58:10.271822Z",
             "content_length": 69632,
             "ignore_crc": false,
             "deprecated": false
         },
         {
-            "name": "D2HD.dll",
-            "crc": "49bf800a",
-            "last_modified": "2026-12-29T20:50:10.276765Z",
-            "content_length": 1368064,
+            "name": "SlashDiabloHD.mpq",
+            "crc": "e7950159",
+            "last_modified": "2026-12-29T20:58:10.275553Z",
+            "content_length": 667029,
             "ignore_crc": false,
             "deprecated": false
         }
