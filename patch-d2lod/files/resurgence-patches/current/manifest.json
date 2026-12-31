@@ -1,129 +1,25 @@
 {
     "files": [
         {
-            "name": "ddraw.dll",
-            "crc": "2dc70e06",
-            "last_modified": "2026-12-31T15:54:44.560704Z",
-            "content_length": 2771968,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "StormLib.dll",
-            "crc": "3baa95a0",
-            "last_modified": "2026-12-31T15:54:44.446703Z",
-            "content_length": 1251840,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "Patch_D2.mpq",
-            "crc": "36510dad",
-            "last_modified": "2026-12-31T15:54:44.438703Z",
-            "content_length": 21883901,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "d2fps.dll",
-            "crc": "6c898e53",
-            "last_modified": "2026-12-31T15:54:44.448703Z",
-            "content_length": 316416,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "D2Win.dll",
-            "crc": "ed9a4f00",
-            "last_modified": "2026-12-31T15:54:44.320703Z",
-            "content_length": 147456,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "README.md",
-            "crc": "f9b93231",
-            "last_modified": "2026-12-31T15:54:44.440703Z",
-            "content_length": 1828,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "D2Glide.dll",
-            "crc": "385dc521",
-            "last_modified": "2026-12-31T15:54:44.319703Z",
-            "content_length": 98304,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "Fog.dll",
-            "crc": "f311bb97",
-            "last_modified": "2026-12-31T15:54:44.320703Z",
-            "content_length": 212992,
+            "name": "d2gl.mpq",
+            "crc": "4bebe9ac",
+            "last_modified": "2026-12-31T16:57:41.350061Z",
+            "content_length": 65115804,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "D2gfx.dll",
             "crc": "f1e0baf6",
-            "last_modified": "2026-12-31T15:54:44.320703Z",
+            "last_modified": "2026-12-31T16:57:41.182060Z",
             "content_length": 77824,
             "ignore_crc": false,
             "deprecated": false
         },
         {
-            "name": "D2Common.dll",
-            "crc": "34f3b1f6",
-            "last_modified": "2026-12-31T15:54:44.312703Z",
-            "content_length": 679936,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "Storm.dll",
-            "crc": "5711a8b4",
-            "last_modified": "2026-12-31T15:54:44.441703Z",
-            "content_length": 372736,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "d2fps.ini",
-            "crc": "",
-            "last_modified": "2026-12-31T15:54:44.448703Z",
-            "content_length": 1765,
-            "ignore_crc": true,
-            "deprecated": false
-        },
-        {
-            "name": "THIRD_PARTY_LICENSES.md",
-            "crc": "9bc12385",
-            "last_modified": "2026-12-31T15:54:44.446703Z",
-            "content_length": 113379,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "LICENSE.md",
-            "crc": "74300ddc",
-            "last_modified": "2026-12-31T15:54:44.320703Z",
-            "content_length": 35100,
-            "ignore_crc": false,
-            "deprecated": false
-        },
-        {
-            "name": "d2gl.ini",
-            "crc": "",
-            "last_modified": "2026-12-31T15:54:44.448703Z",
-            "content_length": 2831,
-            "ignore_crc": true,
-            "deprecated": false
-        },
-        {
             "name": "glide3x.dll",
             "crc": "8f4224b6",
-            "last_modified": "2026-12-31T15:54:44.573704Z",
+            "last_modified": "2026-12-31T16:57:41.374061Z",
             "content_length": 2836992,
             "ignore_crc": false,
             "deprecated": false
@@ -131,33 +27,137 @@
         {
             "name": "D2Resurgence.dll",
             "crc": "710c7a95",
-            "last_modified": "2026-12-31T15:54:44.320703Z",
+            "last_modified": "2026-12-31T16:57:41.182060Z",
             "content_length": 96256,
             "ignore_crc": false,
             "deprecated": false
         },
         {
-            "name": "RELEASES.md",
-            "crc": "157d077b",
-            "last_modified": "2026-12-31T15:54:44.440703Z",
-            "content_length": 1110,
+            "name": "D2Glide.dll",
+            "crc": "385dc521",
+            "last_modified": "2026-12-31T16:57:41.181061Z",
+            "content_length": 98304,
             "ignore_crc": false,
             "deprecated": false
         },
         {
-            "name": "d2gl.mpq",
-            "crc": "4bebe9ac",
-            "last_modified": "2026-12-31T15:54:44.542703Z",
-            "content_length": 65115804,
+            "name": "THIRD_PARTY_LICENSES.md",
+            "crc": "9bc12385",
+            "last_modified": "2026-12-31T16:57:41.272061Z",
+            "content_length": 113379,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "ddraw.dll",
+            "crc": "2dc70e06",
+            "last_modified": "2026-12-31T16:57:41.364061Z",
+            "content_length": 2771968,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "LICENSE.md",
+            "crc": "74300ddc",
+            "last_modified": "2026-12-31T16:57:41.182060Z",
+            "content_length": 35100,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "Storm.dll",
+            "crc": "5711a8b4",
+            "last_modified": "2026-12-31T16:57:41.268061Z",
+            "content_length": 372736,
             "ignore_crc": false,
             "deprecated": false
         },
         {
             "name": "D2Game.dll",
             "crc": "abb59ee3",
-            "last_modified": "2026-12-31T15:54:44.319703Z",
+            "last_modified": "2026-12-31T16:57:41.181061Z",
             "content_length": 1138688,
             "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "Patch_D2.mpq",
+            "crc": "404a9ea9",
+            "last_modified": "2026-12-31T16:57:41.266061Z",
+            "content_length": 21884425,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "RELEASES.md",
+            "crc": "157d077b",
+            "last_modified": "2026-12-31T16:57:41.268061Z",
+            "content_length": 1110,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "StormLib.dll",
+            "crc": "3baa95a0",
+            "last_modified": "2026-12-31T16:57:41.272061Z",
+            "content_length": 1251840,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "D2Common.dll",
+            "crc": "34f3b1f6",
+            "last_modified": "2026-12-31T16:57:41.176060Z",
+            "content_length": 679936,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "d2fps.dll",
+            "crc": "6c898e53",
+            "last_modified": "2026-12-31T16:57:41.274061Z",
+            "content_length": 316416,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "D2Win.dll",
+            "crc": "ed9a4f00",
+            "last_modified": "2026-12-31T16:57:41.182060Z",
+            "content_length": 147456,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "Fog.dll",
+            "crc": "f311bb97",
+            "last_modified": "2026-12-31T16:57:41.182060Z",
+            "content_length": 212992,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "d2fps.ini",
+            "crc": "",
+            "last_modified": "2026-12-31T16:57:41.274061Z",
+            "content_length": 1765,
+            "ignore_crc": true,
+            "deprecated": false
+        },
+        {
+            "name": "README.md",
+            "crc": "f9b93231",
+            "last_modified": "2026-12-31T16:57:41.268061Z",
+            "content_length": 1828,
+            "ignore_crc": false,
+            "deprecated": false
+        },
+        {
+            "name": "d2gl.ini",
+            "crc": "",
+            "last_modified": "2026-12-31T16:57:41.274061Z",
+            "content_length": 2831,
+            "ignore_crc": true,
             "deprecated": false
         }
     ]
